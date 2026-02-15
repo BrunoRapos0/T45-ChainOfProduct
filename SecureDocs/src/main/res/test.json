@@ -1,0 +1,9 @@
+{
+  "id": 123,
+  "timestamp": 17663363400,
+  "seller": "Seller",
+  "buyer": "Buyer",
+  "product": "Indium", 
+  "units": 40000,
+  "amount": 90000000
+}
